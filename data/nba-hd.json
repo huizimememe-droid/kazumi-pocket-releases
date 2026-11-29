@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generatedAt": 1795896572967,
+  "generatedAt": 1795915215829,
   "videos": {
     "10179955657302": {
       "schema": 1,
@@ -10,15 +10,15 @@
         {
           "height": 1080,
           "label": "1080p",
-          "url": "https://vd659.okcdn.ru/?expires=1795982973983&srcIp=172.210.6.69&pr=10&srcAg=UNKNOWN&rjz=43&ms=178.237.23.10&type=5&sig=7lSlKexFAZc&ct=0&urls=95.163.35.13&clientType=0&zs=43&id=8548603333206&rjr=8"
+          "url": "https://vd659.okcdn.ru/?expires=1796001616760&srcIp=132.196.20.24&pr=10&srcAg=UNKNOWN&rjz=43&ms=178.237.23.10&type=5&sig=058FypXL-Jo&ct=0&urls=95.163.35.13&clientType=0&zs=43&id=8548603333206&rjr=8"
         },
         {
           "height": 720,
           "label": "720p",
-          "url": "https://vd659.okcdn.ru/?expires=1795982973983&srcIp=172.210.6.69&pr=10&srcAg=UNKNOWN&rjz=43&ms=178.237.23.10&type=3&sig=U2D5sP5Rh-0&ct=0&urls=95.163.35.13&clientType=0&zs=43&id=8548603333206&rjr=8"
+          "url": "https://vd659.okcdn.ru/?expires=1796001616760&srcIp=132.196.20.24&pr=10&srcAg=UNKNOWN&rjz=43&ms=178.237.23.10&type=3&sig=OH8RikjbRSo&ct=0&urls=95.163.35.13&clientType=0&zs=43&id=8548603333206&rjr=8"
         }
       ],
-      "expiresAt": 1795968574094
+      "expiresAt": 1795987216857
     },
     "10071262169656": {
       "schema": 1,
@@ -28,10 +28,10 @@
         {
           "height": 720,
           "label": "720p",
-          "url": "https://vd666.okcdn.ru/?expires=1795948232941&srcIp=20.186.119.227&pr=10&srcAg=UNKNOWN&rjz=43&ms=178.237.23.17&type=3&sig=Nt8sCAO88oY&ct=0&urls=176.112.172.26&clientType=0&zs=43&id=8509979494968&rjr=8"
+          "url": "https://vd710.okcdn.ru/?expires=1796001616941&srcIp=132.196.20.24&pr=10&srcAg=UNKNOWN&rjz=43&ms=176.112.172.26&type=3&sig=ISCcgkBj17U&ct=0&urls=178.237.23.17&clientType=0&zs=43&id=8509979494968&rjr=8"
         }
       ],
-      "expiresAt": 1795933833019
+      "expiresAt": 1795987217033
     }
   }
 }
